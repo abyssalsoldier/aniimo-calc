@@ -1,6 +1,6 @@
 {
   "source": "https://aniimotools.dev/creatures/",
-  "generated": "2026-12-10",
+  "generated": "2026-12-13",
   "abilities": ["Fire","Water","Grass","Earth","Lightning","Ice","Wind","Dark","Light","Hauling","Artisanship","Leisure","Perfumery"],
   "aniimo": [
     {"id":"bailite","page":"bailite","name":"Bailite","form":null,"prismana":false,"unobtainable":false,"elements":["Earth"],"abilities":{"Earth":3,"Hauling":3},"stats":["ATK","P.DEF"],"wiki":"https://aniimotools.dev/creatures/bailite/"},
@@ -149,7 +149,7 @@
     {"id":"irisal-plateau","page":"irisal","name":"Irisal","form":"Plateau Form","prismana":false,"unobtainable":false,"elements":["Grass"],"abilities":{"Grass":3,"Leisure":3},"stats":["ATK","REGEN"],"wiki":"https://aniimotools.dev/creatures/irisal/#form=rainstorm-form"},
     {"id":"irisal-prismana","page":"irisal","name":"Irisal","form":"Prismana Form","prismana":true,"unobtainable":false,"elements":["Grass"],"abilities":{"Grass":4,"Leisure":4},"stats":["ATK","REGEN"],"wiki":"https://aniimotools.dev/creatures/irisal/#form=mudflat-form"},
     {"id":"irisal-timberline","page":"irisal","name":"Irisal","form":"Timberline Form","prismana":false,"unobtainable":false,"elements":["Grass"],"abilities":{"Grass":3,"Leisure":3},"stats":["ATK","REGEN"],"wiki":"https://aniimotools.dev/creatures/irisal/#form=prismana"},
-    {"id":"irisalis","page":"irisalis","name":"Irisalis","form":null,"prismana":true,"unobtainable":false,"elements":["Grass"],"abilities":{"Grass":4,"Leisure":4},"stats":["ATK","REGEN"],"wiki":"https://aniimotools.dev/creatures/irisalis/"},
+    {"id":"irisalis","page":"irisalis","name":"Irisalis","form":null,"prismana":false,"unobtainable":false,"elements":["Grass"],"abilities":{"Grass":4,"Leisure":4},"stats":["ATK","REGEN"],"wiki":"https://aniimotools.dev/creatures/irisalis/"},
     {"id":"jabster","page":"jabster","name":"Jabster","form":null,"prismana":false,"unobtainable":false,"elements":["Ice","Dark"],"abilities":{"Ice":3,"Dark":2,"Artisanship":3},"stats":["BREAK","P.DEF"],"wiki":"https://aniimotools.dev/creatures/jabster/"},
     {"id":"jabster-prismana","page":"jabster","name":"Jabster","form":"Prismana Form","prismana":true,"unobtainable":false,"elements":["Ice","Lightning"],"abilities":{"Lightning":3,"Ice":4,"Artisanship":4},"stats":["BREAK","P.DEF"],"wiki":"https://aniimotools.dev/creatures/jabster/#form=v1040302"},
     {"id":"jabster-rainfall","page":"jabster","name":"Jabster","form":"Rainfall Form","prismana":false,"unobtainable":false,"elements":["Ice","Water"],"abilities":{"Water":2,"Ice":3,"Artisanship":3},"stats":["BREAK","P.DEF"],"wiki":"https://aniimotools.dev/creatures/jabster/#form=v1040303"},
@@ -253,7 +253,7 @@
     {"id":"skippy","page":"skippy","name":"Skippy","form":null,"prismana":false,"unobtainable":false,"elements":["Water"],"abilities":{"Water":1,"Hauling":1},"stats":[],"wiki":"https://aniimotools.dev/creatures/skippy/"},
     {"id":"skippy-flowerfield","page":"skippy","name":"Skippy","form":"Flowerfield Form","prismana":false,"unobtainable":false,"elements":["Water"],"abilities":{"Water":1,"Hauling":1},"stats":[],"wiki":"https://aniimotools.dev/creatures/skippy/#form=highland-form"},
     {"id":"skippy-snowfield","page":"skippy","name":"Skippy","form":"Snowfield Form","prismana":false,"unobtainable":false,"elements":["Water","Ice"],"abilities":{"Water":1,"Ice":1,"Hauling":1},"stats":[],"wiki":"https://aniimotools.dev/creatures/skippy/#form=mountain-woods-form"},
-    {"id":"somniwing","page":"somniwing","name":"Somniwing","form":null,"prismana":true,"unobtainable":false,"elements":["Wind","Grass"],"abilities":{"Grass":4,"Wind":3,"Leisure":4},"stats":["HP","REGEN"],"wiki":"https://aniimotools.dev/creatures/somniwing/"},
+    {"id":"somniwing","page":"somniwing","name":"Somniwing","form":null,"prismana":false,"unobtainable":false,"elements":["Wind","Grass"],"abilities":{"Grass":4,"Wind":3,"Leisure":4},"stats":["HP","REGEN"],"wiki":"https://aniimotools.dev/creatures/somniwing/"},
     {"id":"sparkelf","page":"sparkelf","name":"Sparkelf","form":null,"prismana":false,"unobtainable":false,"elements":["Fire"],"abilities":{"Fire":3},"stats":["ATK","HP"],"wiki":"https://aniimotools.dev/creatures/sparkelf/"},
     {"id":"sparkelf-prismana","page":"sparkelf","name":"Sparkelf","form":"Prismana Form","prismana":true,"unobtainable":false,"elements":["Fire"],"abilities":{"Fire":4},"stats":["ATK","HP"],"wiki":"https://aniimotools.dev/creatures/sparkelf/#form=v6999301"},
     {"id":"sparki","page":"sparki","name":"Sparki","form":null,"prismana":false,"unobtainable":false,"elements":["Fire"],"abilities":{"Fire":2},"stats":[],"wiki":"https://aniimotools.dev/creatures/sparki/"},
