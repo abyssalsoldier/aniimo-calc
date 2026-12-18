@@ -1,6 +1,6 @@
 {
   "source": "https://aniimotools.dev/creatures/",
-  "generated": "2026-12-13",
+  "generated": "2026-12-18",
   "abilities": ["Fire","Water","Grass","Earth","Lightning","Ice","Wind","Dark","Light","Hauling","Artisanship","Leisure","Perfumery"],
   "aniimo": [
     {"id":"bailite","page":"bailite","name":"Bailite","form":null,"prismana":false,"unobtainable":false,"elements":["Earth"],"abilities":{"Earth":3,"Hauling":3},"stats":["ATK","P.DEF"],"wiki":"https://aniimotools.dev/creatures/bailite/"},
@@ -230,7 +230,7 @@
     {"id":"rookey-snowfield","page":"rookey","name":"Rookey","form":"Snowfield Form","prismana":false,"unobtainable":false,"elements":["Dark","Ice"],"abilities":{"Ice":2,"Dark":3,"Hauling":3},"stats":["BREAK","P.DEF"],"wiki":"https://aniimotools.dev/creatures/rookey/#form=highland-form"},
     {"id":"rookey-timberline","page":"rookey","name":"Rookey","form":"Timberline Form","prismana":false,"unobtainable":false,"elements":["Dark"],"abilities":{"Dark":3,"Hauling":3},"stats":["BREAK","P.DEF"],"wiki":"https://aniimotools.dev/creatures/rookey/#form=mountain-woods-form"},
     {"id":"royalby","page":"royalby","name":"Royalby","form":null,"prismana":false,"unobtainable":false,"elements":["Wind"],"abilities":{"Wind":3},"stats":["REGEN","ATK"],"wiki":"https://aniimotools.dev/creatures/royalby/"},
-    {"id":"royalby-prismana","page":"royalby","name":"Royalby","form":"Prismana Form","prismana":true,"unobtainable":false,"elements":["Wind","Light"],"abilities":{"Wind":4,"Light":3,"Leisure":4},"stats":["REGEN","ATK"],"wiki":"https://aniimotools.dev/creatures/royalby/#form=v1061403"},
+    {"id":"royalby-prismana","page":"royalby","name":"Royalby","form":"Prismana Form","prismana":true,"unobtainable":false,"elements":["Wind","Light"],"abilities":{"Wind":4,"Light":3,"Artisanship":4,"Leisure":4},"stats":["REGEN","ATK"],"wiki":"https://aniimotools.dev/creatures/royalby/#form=v1061403"},
     {"id":"salabask","page":"salabask","name":"Salabask","form":null,"prismana":false,"unobtainable":false,"elements":["Grass","Water"],"abilities":{"Grass":1,"Water":1,"Hauling":1},"stats":[],"wiki":"https://aniimotools.dev/creatures/salabask/"},
     {"id":"saws","page":"saws","name":"Saws","form":null,"prismana":false,"unobtainable":false,"elements":["Water"],"abilities":{"Water":1,"Hauling":1},"stats":[],"wiki":"https://aniimotools.dev/creatures/saws/"},
     {"id":"scorchhowl","page":"scorchhowl","name":"Scorchhowl","form":null,"prismana":false,"unobtainable":false,"elements":["Fire"],"abilities":{"Fire":3,"Hauling":3},"stats":["ATK","REGEN"],"wiki":"https://aniimotools.dev/creatures/scorchhowl/"},
